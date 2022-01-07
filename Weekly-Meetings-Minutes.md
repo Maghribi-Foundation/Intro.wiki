@@ -4,11 +4,14 @@
 
 ## Agenda
 
-1. Choose a Historian
-2. Brainstorm a DAO goal
-3. Goals for next week
+1. Schmoozing
+2. Choose a Historian
+3. Brainstorm a DAO goal
+4. Brainstorm Roadmap
+5. Goals for next week
    - generate git issues
-4. 
+6. ...
+7. Profit!
 
 
 
