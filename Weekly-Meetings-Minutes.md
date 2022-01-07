@@ -6,7 +6,9 @@
 
 1. Choose a Historian
 2. Brainstorm a DAO goal
-3. 
+3. Goals for next week
+   - generate git issues
+4. 
 
 
 
