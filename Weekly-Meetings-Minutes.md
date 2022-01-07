@@ -1,5 +1,5 @@
 # Week 1:  1/11/22
-### Convener:
+### Convener: Dr. C
 ### Historian:
 
 ## Agenda
