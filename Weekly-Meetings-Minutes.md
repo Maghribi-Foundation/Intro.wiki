@@ -1,4 +1,4 @@
-# Week 1  1/11/22
+# Week 1:  1/11/22
 ### Convener:
 ### Historian:
 
